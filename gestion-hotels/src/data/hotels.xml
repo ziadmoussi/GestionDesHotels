@@ -1,0 +1,121 @@
+<gestionHotels>
+
+    <hotels>
+
+        <hotel id="H001">
+            <nom>Hotel Royal</nom>
+            <etoiles>5</etoiles>
+            <ville>Casablanca</ville>
+            <adresse>Avenue Hassan II, Casablanca</adresse>
+            <description>Un hôtel luxueux situé au cœur de Casablanca.</description>
+
+            <services>
+                <service>WiFi</service>
+                <service>Piscine</service>
+                <service>Parking</service>
+                <service>Restaurant</service>
+                <service>Salle de sport</service>
+            </services>
+
+            <chambres>
+                <chambre numero="101" type="single">
+                    <prix>350</prix>
+                    <disponible>oui</disponible>
+                    <vue>Mer</vue>
+                </chambre>
+
+                <chambre numero="102" type="double">
+                    <prix>550</prix>
+                    <disponible>non</disponible>
+                    <vue>Ville</vue>
+                </chambre>
+
+                <chambre numero="103" type="suite">
+                    <prix>1200</prix>
+                    <disponible>oui</disponible>
+                    <vue>Mer</vue>
+                </chambre>
+            </chambres>
+        </hotel>
+
+        
+        <hotel id="H002">
+            <nom>Sunset Beach Resort</nom>
+            <etoiles>4</etoiles>
+            <ville>Agadir</ville>
+            <adresse>Plage Taghazout, Agadir</adresse>
+            <description>Un hôtel moderne avec une vue magnifique sur l’océan.</description>
+
+            <services>
+                <service>WiFi</service>
+                <service>Piscine</service>
+                <service>Spa</service>
+                <service>Petit déjeuner inclus</service>
+            </services>
+
+            <chambres>
+                <chambre numero="201" type="single">
+                    <prix>300</prix>
+                    <disponible>oui</disponible>
+                    <vue>Jardin</vue>
+                </chambre>
+
+                <chambre numero="202" type="suite">
+                    <prix>900</prix>
+                    <disponible>oui</disponible>
+                    <vue>Mer</vue>
+                </chambre>
+
+                <chambre numero="203" type="double">
+                    <prix>550</prix>
+                    <disponible>non</disponible>
+                    <vue>Mer</vue>
+                </chambre>
+            </chambres>
+        </hotel>
+
+    </hotels>
+
+    <!-- CLIENTS -->
+    <clients>
+
+        <client id="C001">
+            <nom>Ben Ali</nom>
+            <prenom>Youssef</prenom>
+            <telephone>0612345678</telephone>
+            <email>youssefYahoo@hotmail.fr</email>
+        </client>
+
+        <client id="C002">
+            <nom>El Amrani</nom>
+            <prenom>Younes</prenom>
+            <telephone>0698765432</telephone>
+            <email>amraniysf12@gmail.com</email>
+        </client>
+
+    </clients>
+
+    <!-- RÉSERVATIONS -->
+    <reservations>
+
+        <reservation id="R001">
+            <hotelId>H001</hotelId>
+            <chambreNumero>101</chambreNumero>
+            <clientId>C001</clientId>
+            <dateDebut>2025-01-10</dateDebut>
+            <dateFin>2025-01-15</dateFin>
+            <statut>confirmée</statut>
+        </reservation>
+
+        <reservation id="R002">
+            <hotelId>H002</hotelId>
+            <chambreNumero>202</chambreNumero>
+            <clientId>C002</clientId>
+            <dateDebut>2025-02-03</dateDebut>
+            <dateFin>2025-02-07</dateFin>
+            <statut>en attente</statut>
+        </reservation>
+
+    </reservations>
+
+</gestionHotels>

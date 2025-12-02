@@ -1,0 +1,322 @@
+{
+  "gestionHotels": {
+    "hotels": {
+      "hotel": [
+        {
+          "id": "H001",
+          "nom": "Hotel Royal",
+          "etoiles": 5,
+          "ville": "Casablanca",
+          "adresse": "Avenue Hassan II, Casablanca",
+          "description": "Un hôtel luxueux situé au cœur de Casablanca.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Parking", "Restaurant", "Salle de sport"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "101", "type": "single", "prix": 350, "disponible": "oui", "vue": "Mer"},
+              {"numero": "102", "type": "double", "prix": 550, "disponible": "non", "vue": "Ville"},
+              {"numero": "103", "type": "suite", "prix": 1200, "disponible": "oui", "vue": "Mer"}
+            ]
+          }
+        },
+        {
+          "id": "H002",
+          "nom": "Sunset Beach Resort",
+          "etoiles": 4,
+          "ville": "Agadir",
+          "adresse": "Plage Taghazout, Agadir",
+          "description": "Un hôtel moderne avec une vue magnifique sur l'océan.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Spa", "Petit déjeuner inclus"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "201", "type": "single", "prix": 300, "disponible": "oui", "vue": "Jardin"},
+              {"numero": "202", "type": "suite", "prix": 900, "disponible": "oui", "vue": "Mer"},
+              {"numero": "203", "type": "double", "prix": 550, "disponible": "non", "vue": "Mer"}
+            ]
+          }
+        },
+        {
+          "id": "H003",
+          "nom": "Palais des Roses",
+          "etoiles": 5,
+          "ville": "Marrakech",
+          "adresse": "Route de l'Ourika, Marrakech",
+          "description": "Hôtel de luxe avec architecture traditionnelle marocaine et jardins exotiques.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Spa", "Restaurant gastronomique", "Parking", "Service de conciergerie"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "301", "type": "double", "prix": 650, "disponible": "oui", "vue": "Jardin"},
+              {"numero": "302", "type": "suite", "prix": 1500, "disponible": "oui", "vue": "Atlas"},
+              {"numero": "303", "type": "single", "prix": 450, "disponible": "non", "vue": "Piscine"},
+              {"numero": "304", "type": "suite", "prix": 2000, "disponible": "oui", "vue": "Jardin"}
+            ]
+          }
+        },
+        {
+          "id": "H004",
+          "nom": "Atlas Mountain View",
+          "etoiles": 3,
+          "ville": "Ifrane",
+          "adresse": "Avenue Hassan II, Ifrane",
+          "description": "Hôtel confortable avec vue panoramique sur les montagnes de l'Atlas.",
+          "services": {
+            "service": ["WiFi", "Parking", "Restaurant", "Chauffage"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "401", "type": "single", "prix": 250, "disponible": "oui", "vue": "Montagne"},
+              {"numero": "402", "type": "double", "prix": 400, "disponible": "oui", "vue": "Montagne"},
+              {"numero": "403", "type": "double", "prix": 420, "disponible": "non", "vue": "Ville"}
+            ]
+          }
+        },
+        {
+          "id": "H005",
+          "nom": "Ocean Breeze Hotel",
+          "etoiles": 4,
+          "ville": "Essaouira",
+          "adresse": "Boulevard Mohammed V, Essaouira",
+          "description": "Hôtel face à la mer avec accès direct à la plage et terrasse panoramique.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Plage privée", "Restaurant", "Parking", "Spa"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "501", "type": "single", "prix": 380, "disponible": "oui", "vue": "Mer"},
+              {"numero": "502", "type": "double", "prix": 580, "disponible": "oui", "vue": "Mer"},
+              {"numero": "503", "type": "suite", "prix": 1100, "disponible": "oui", "vue": "Mer"},
+              {"numero": "504", "type": "double", "prix": 600, "disponible": "non", "vue": "Mer"}
+            ]
+          }
+        },
+        {
+          "id": "H006",
+          "nom": "Riad Al Andalus",
+          "etoiles": 4,
+          "ville": "Fès",
+          "adresse": "Médina de Fès, Fès",
+          "description": "Riad authentique restauré dans la médina historique de Fès.",
+          "services": {
+            "service": ["WiFi", "Petit déjeuner inclus", "Terrasse panoramique", "Restaurant traditionnel"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "601", "type": "single", "prix": 320, "disponible": "oui", "vue": "Médina"},
+              {"numero": "602", "type": "double", "prix": 520, "disponible": "oui", "vue": "Cour intérieure"},
+              {"numero": "603", "type": "suite", "prix": 950, "disponible": "non", "vue": "Médina"}
+            ]
+          }
+        },
+        {
+          "id": "H007",
+          "nom": "Desert Oasis Resort",
+          "etoiles": 5,
+          "ville": "Merzouga",
+          "adresse": "Route des Dunes, Merzouga",
+          "description": "Lodge de luxe au bord du désert avec expérience de camping berbère.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Excursions désert", "Restaurant", "Parking", "Spa", "Observation étoiles"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "701", "type": "double", "prix": 750, "disponible": "oui", "vue": "Désert"},
+              {"numero": "702", "type": "suite", "prix": 1800, "disponible": "oui", "vue": "Désert"},
+              {"numero": "703", "type": "double", "prix": 800, "disponible": "oui", "vue": "Dunes"}
+            ]
+          }
+        },
+        {
+          "id": "H008",
+          "nom": "City Center Business Hotel",
+          "etoiles": 3,
+          "ville": "Rabat",
+          "adresse": "Avenue Allal Ben Abdellah, Rabat",
+          "description": "Hôtel d'affaires moderne au centre-ville de Rabat.",
+          "services": {
+            "service": ["WiFi", "Salle de conférence", "Parking", "Restaurant", "Service de blanchisserie"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "801", "type": "single", "prix": 280, "disponible": "oui", "vue": "Ville"},
+              {"numero": "802", "type": "double", "prix": 450, "disponible": "oui", "vue": "Ville"},
+              {"numero": "803", "type": "single", "prix": 290, "disponible": "non", "vue": "Ville"}
+            ]
+          }
+        },
+        {
+          "id": "H009",
+          "nom": "Blue Pearl Resort",
+          "etoiles": 4,
+          "ville": "Chefchaouen",
+          "adresse": "Rue Hassan I, Chefchaouen",
+          "description": "Hôtel charmant dans la ville bleue avec vue sur les montagnes du Rif.",
+          "services": {
+            "service": ["WiFi", "Petit déjeuner inclus", "Terrasse", "Restaurant", "Parking"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "901", "type": "single", "prix": 340, "disponible": "oui", "vue": "Montagne"},
+              {"numero": "902", "type": "double", "prix": 560, "disponible": "oui", "vue": "Ville bleue"},
+              {"numero": "903", "type": "double", "prix": 580, "disponible": "oui", "vue": "Montagne"}
+            ]
+          }
+        },
+        {
+          "id": "H010",
+          "nom": "Medina Palace",
+          "etoiles": 4,
+          "ville": "Tanger",
+          "adresse": "Kasbah, Tanger",
+          "description": "Hôtel historique avec vue sur le détroit de Gibraltar.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Restaurant", "Parking", "Spa", "Terrasse panoramique"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1001", "type": "single", "prix": 400, "disponible": "oui", "vue": "Mer"},
+              {"numero": "1002", "type": "double", "prix": 650, "disponible": "oui", "vue": "Détroit"},
+              {"numero": "1003", "type": "suite", "prix": 1300, "disponible": "non", "vue": "Mer"},
+              {"numero": "1004", "type": "double", "prix": 680, "disponible": "oui", "vue": "Kasbah"}
+            ]
+          }
+        },
+        {
+          "id": "H011",
+          "nom": "Atlas Grand Hotel",
+          "etoiles": 5,
+          "ville": "Ouarzazate",
+          "adresse": "Avenue Mohammed V, Ouarzazate",
+          "description": "Hôtel de luxe près des studios de cinéma avec piscine et spa.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Spa", "Restaurant", "Parking", "Salle de sport", "Cinéma"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1101", "type": "double", "prix": 700, "disponible": "oui", "vue": "Atlas"},
+              {"numero": "1102", "type": "suite", "prix": 1600, "disponible": "oui", "vue": "Atlas"},
+              {"numero": "1103", "type": "double", "prix": 720, "disponible": "oui", "vue": "Piscine"},
+              {"numero": "1104", "type": "suite", "prix": 1900, "disponible": "non", "vue": "Atlas"}
+            ]
+          }
+        },
+        {
+          "id": "H012",
+          "nom": "Coastal View Inn",
+          "etoiles": 3,
+          "ville": "Asilah",
+          "adresse": "Boulevard de la Plage, Asilah",
+          "description": "Hôtel familial face à la plage avec chambres confortables.",
+          "services": {
+            "service": ["WiFi", "Parking", "Restaurant", "Accès plage"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1201", "type": "single", "prix": 220, "disponible": "oui", "vue": "Mer"},
+              {"numero": "1202", "type": "double", "prix": 380, "disponible": "oui", "vue": "Mer"},
+              {"numero": "1203", "type": "double", "prix": 400, "disponible": "non", "vue": "Plage"}
+            ]
+          }
+        },
+        {
+          "id": "H013",
+          "nom": "Royal Garden Hotel",
+          "etoiles": 4,
+          "ville": "Meknès",
+          "adresse": "Place El Hedim, Meknès",
+          "description": "Hôtel élégant près des monuments historiques de Meknès.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Restaurant", "Parking", "Jardin"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1301", "type": "single", "prix": 310, "disponible": "oui", "vue": "Jardin"},
+              {"numero": "1302", "type": "double", "prix": 510, "disponible": "oui", "vue": "Ville"},
+              {"numero": "1303", "type": "suite", "prix": 980, "disponible": "oui", "vue": "Jardin"}
+            ]
+          }
+        },
+        {
+          "id": "H014",
+          "nom": "Sahara Luxury Camp",
+          "etoiles": 5,
+          "ville": "Zagora",
+          "adresse": "Route de M'Hamid, Zagora",
+          "description": "Campement de luxe dans le désert avec tentes climatisées et expérience authentique.",
+          "services": {
+            "service": ["WiFi", "Piscine", "Excursions désert", "Restaurant", "Parking", "Spa", "Chameaux"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1401", "type": "double", "prix": 850, "disponible": "oui", "vue": "Désert"},
+              {"numero": "1402", "type": "suite", "prix": 2100, "disponible": "oui", "vue": "Dunes"},
+              {"numero": "1403", "type": "double", "prix": 900, "disponible": "non", "vue": "Désert"}
+            ]
+          }
+        },
+        {
+          "id": "H015",
+          "nom": "Harbor View Hotel",
+          "etoiles": 3,
+          "ville": "Casablanca",
+          "adresse": "Boulevard de la Corniche, Casablanca",
+          "description": "Hôtel économique avec vue sur le port de Casablanca.",
+          "services": {
+            "service": ["WiFi", "Parking", "Restaurant"]
+          },
+          "chambres": {
+            "chambre": [
+              {"numero": "1501", "type": "single", "prix": 200, "disponible": "oui", "vue": "Port"},
+              {"numero": "1502", "type": "double", "prix": 350, "disponible": "oui", "vue": "Port"},
+              {"numero": "1503", "type": "single", "prix": 210, "disponible": "non", "vue": "Ville"}
+            ]
+          }
+        }
+      ]
+    },
+    "clients": {
+      "client": [
+        {
+          "id": "C001",
+          "nom": "Ben Ali",
+          "prenom": "Youssef",
+          "telephone": "0612345678",
+          "email": "youssefYahoo@hotmail.fr"
+        },
+        {
+          "id": "C002",
+          "nom": "El Amrani",
+          "prenom": "Younes",
+          "telephone": "0698765432",
+          "email": "amraniysf12@gmail.com"
+        }
+      ]
+    },
+    "reservations": {
+      "reservation": [
+        {
+          "id": "R001",
+          "hotelId": "H001",
+          "chambreNumero": "101",
+          "clientId": "C001",
+          "dateDebut": "2025-01-10",
+          "dateFin": "2025-01-15",
+          "statut": "confirmée"
+        },
+        {
+          "id": "R002",
+          "hotelId": "H002",
+          "chambreNumero": "202",
+          "clientId": "C002",
+          "dateDebut": "2025-02-03",
+          "dateFin": "2025-02-07",
+          "statut": "en attente"
+        }
+      ]
+    }
+  }
+}
